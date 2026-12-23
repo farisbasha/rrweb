@@ -1,5 +1,16 @@
 # @rrweb/record
 
+## 2.4.2
+
+### Patch Changes
+
+- [#2088](https://github.com/rrweb-io/rrweb/pull/2088) [`95a30c1`](https://github.com/rrweb-io/rrweb/commit/95a30c1d74bfe50082cfae9fa1c1e15a9948a49f) Thanks [@drakonen](https://github.com/drakonen)! - Fix recording of CSS URLs with whitespace inside `url(...)`, including quoted filenames containing parentheses.
+
+- Updated dependencies []:
+  - rrweb@2.4.2
+  - @rrweb/types@2.4.2
+  - @rrweb/utils@2.4.2
+
 ## 2.4.1
 
 ### Patch Changes

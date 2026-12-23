@@ -1,5 +1,16 @@
 # @rrweb/browser-client
 
+## 2.4.2
+
+### Patch Changes
+
+- Updated dependencies [[`95a30c1`](https://github.com/rrweb-io/rrweb/commit/95a30c1d74bfe50082cfae9fa1c1e15a9948a49f)]:
+  - @rrweb/record@2.4.2
+  - rrweb@2.4.2
+  - @rrweb/types@2.4.2
+  - @rrweb/utils@2.4.2
+  - @rrweb/rrweb-plugin-sequential-id-record@2.4.2
+
 ## 2.4.1
 
 ### Patch Changes
